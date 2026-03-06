@@ -1,0 +1,16 @@
+POST http://localhost:4004/admin/Employees
+Content-Type: application/json
+
+{"ID": "4",
+      "firstName"   : "Deependra Pratap",
+      "lastName"    : "Singh",
+      "email"       : "deependra.s@gmail.com",
+      "department"  : "Backend",
+      "designation" : "Product Analyst",
+      "joinDate"    : "2025-12-12",
+      "userId"      : "SLS1209"
+      }
+
+###
+GET http://localhost:4004/admin/Employees
+Content-Type: application/json

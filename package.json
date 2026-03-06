@@ -1,0 +1,44 @@
+{
+  "name": "LeaveManageSystem",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9",
+    "express": "^4",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "dev": "cds watch --profile hybrid"
+  },
+  "cds": {
+    "requires": {
+      "[hybrid]": {
+        "auth": {
+          "kind": "mocked"
+        }
+      },
+      "auth": {
+        "kind": "xsuaa"
+      },
+      "[production]": {
+        "auth": {
+          "kind": "xsuaa"
+        }
+      }
+    },
+    "sql": {
+      "native_hana_associations": true
+    },
+    "server": {
+      "body_parser": {
+        "limit": "10mb"
+      }
+    }
+  }
+}
